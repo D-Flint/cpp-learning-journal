@@ -1,0 +1,5 @@
+# Keep local compiler output and private settings out of practice commits.
+/practice
+/a.out
+*.o
+.env
