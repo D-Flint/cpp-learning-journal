@@ -3,8 +3,8 @@
 ## Where to pick up
 
 - **Background** — The learner has studied through loops; functions and later topics are new.
-- **Current topic** — Decisions: practice a ticket discount using an `if` statement.
-- **Status** — Practicing. The discount implementation works; check the learner's own reasoning about threshold and zero cases before introducing functions.
+- **Current topic** — Decisions and loops: process several ticket orders.
+- **Status** — Practicing. The learner explained the discount threshold; check independent loop use and zero orders before introducing functions.
 
 ## Practice notes
 
@@ -12,3 +12,4 @@
 - **Follow-up:** After an explanation of cents as the chosen unit, the learner predicted 5250 for a doubled ticket price and 800 cents for four tickets at 200 cents each. An independent explanation of units remains to be checked. Next, explain a discount decision and ask for a prediction before assigning a short exercise.
 - **Decision introduction:** After seeing an `if` example, the learner correctly predicted that counts of 5 and 0 do and do not trigger the discount, respectively, and noticed the total was fixed in the example. Practice applying the condition independently in [ticket discount](../exercises/decisions/01-ticket-discount.cpp); check the threshold and zero cases afterward.
 - **Discount review:** The learner implemented the discount after a closely related example. It compiled without diagnostics; reviewer checks with counts 3, 4, 5 and 0 produced 3000, 3500, 4500 and 0 cents. The learner's predictions and explanation of these cases remain to be checked, as does independent transfer without the example.
+- **Threshold follow-up:** The learner correctly explained why 4 receives the discount and 3 does not, predicted totals of 3500 and 3000, and explained that `> 4` excludes 4. They requested moderately challenging loop practice; [ticket orders](../exercises/loops/01-ticket-orders.cpp) combines loops, decisions and totals. Independent transfer and the zero-orders boundary remain to be checked.
