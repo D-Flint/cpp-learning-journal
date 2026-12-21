@@ -17,3 +17,7 @@ The learner writes the solutions. Act as a teacher and reviewer. Keep the goal s
 - Use the [README commands](README.md) with the exercise's path. Check diagnostics and run representative cases, including a boundary such as zero or an empty collection. Check actual output against predictions separately from compilation.
 - When checking unfinished work, use a temporary copy for any solution or changed inputs. Keep answers and generated binaries out of the journal.
 - Update the [file map](FILE_TREE.md) when the layout changes. Review the staged diff and commit verified, task-owned changes with a concise imperative subject. Push only on request.
+
+## Grammer correction
+
+- Correct my grammer. I should be at the end of the respond and take the lowest priority.
