@@ -4,7 +4,7 @@
 
 - **Background** — The learner has studied through loops; functions and later topics are new.
 - **Current topic** — Decisions and loops: process several ticket orders.
-- **Status** — Practicing. The learner explained the discount threshold; check independent loop use and zero orders before introducing functions.
+- **Status** — Practicing. The learner completed the order loop with placement hints; check independent transfer and zero-order reasoning before introducing functions.
 
 ## Practice notes
 
@@ -16,3 +16,4 @@
 - **Order loop review:** After the task was clarified with examples, the learner wrote a loop that reads three orders and calculates each discounted total correctly. It compiled without diagnostics and gave 3000, 3500 and 4500 for inputs 3, 4 and 5. The daily total and discount count are not yet implemented; a zero-order temporary variation printed nothing. Prompt the learner to keep summary values across iterations and print them afterward.
 - **Summary attempt:** Following a hint to initialize two summary variables outside the loop, the learner accumulated the total and counted discounts. The code compiled without diagnostics, but printed the running total before adding the current order and printed both summaries inside the loop. For 3, 4 and 5 it last displayed 6500 and 2; zero orders displayed no summary. Learner should fix placement and check the final and zero-order summaries.
 - **Summary follow-up:** After a placement hint, the learner moved the summary after the loop. Reviewer checks gave 11000 cents and 2 discounts for 3, 4, 5; 4000 and 0 for 0, 1, 3; and 0 and 0 for zero orders. Per-order output was also moved outside the loop, so only the last order is displayed (and a misleading zero order is shown when there are none). Ask the learner to move those per-order lines back inside while retaining the summary outside.
+- **Order loop completed:** After a hint, the learner correctly explained why order details belong inside the loop and the summary after it, then corrected the output. It compiled without diagnostics; reviewer checks for 3, 4, 5 and 0, 1, 3 showed each order and correct summaries, and zero orders showed only a zero summary. Independent transfer and the learner's explanation of the zero case remain open.
