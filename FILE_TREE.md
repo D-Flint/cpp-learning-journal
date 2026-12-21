@@ -4,6 +4,7 @@
 | --- | --- |
 | [README.md](README.md) | First task and compiler commands |
 | [exercises/values/](exercises/values/) | Numbered practice files, starting with [ticket totals](exercises/values/01-ticket-total.cpp) |
+| [exercises/decisions/](exercises/decisions/) | Decision practice, starting with [ticket discounts](exercises/decisions/01-ticket-discount.cpp) |
 | [learning/teaching.md](learning/teaching.md) | Lesson cycle and assessment |
 | [learning/cheatsheet.md](learning/cheatsheet.md) | Syntax examples |
 | [learning/roadmap.md](learning/roadmap.md) | Topic sequence and project ideas |
