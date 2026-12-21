@@ -1,4 +1,4 @@
-# C--learning-journal
+# C++-learning-journal
 
 Practice C++ in small, runnable programs. Make a prediction, write a few lines, then check what happened.
 
