@@ -20,4 +20,4 @@ The learner writes the solutions. Act as a teacher and reviewer. Keep the goal s
 
 ## Grammer correction
 
-- Correct my grammer. I should be at the end of the respond and take the lowest priority.
+- Correct my grammer by telling me what did I do wrong and what should I do instead. I should be at the end of the respond and take the lowest priority.

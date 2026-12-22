@@ -14,11 +14,31 @@
   g++ -std=c++20 -Wall -Wextra -Wpedantic exercises/loops/01-ticket-orders.cpp -o practice && ./practice
 */
 #include <iostream>
+using namespace std;
 
 int main() {
   const int priceCents{1000};
   const int orderCount{3};
   // Each order gets its own discount; the day's total combines them.
+
+  int ticketAmount = 0, totalCents = 0, daysTotal = 0, numberOfDiscount = 0;
+
+  for (int i = 1; i <= orderCount; i++) {
+    cout << "\nEnter ticket amount: ";
+    cin >> ticketAmount;
+    totalCents = ticketAmount * priceCents;
+
+    if (ticketAmount >= 4) {
+      totalCents = totalCents - 500;
+      numberOfDiscount++;
+    }
+    daysTotal = daysTotal + totalCents;
+
+    cout << "\n\tAmount of tickets: " << ticketAmount;
+    cout << "\n\tTotal price: " << totalCents;
+  } 
+  cout << "\n\tDay's total: " << daysTotal;
+  cout << "\n\tNumber of discount: " << numberOfDiscount;
 
   // TODO: Process the orders and print the requested results.
   (void)priceCents;

@@ -18,6 +18,8 @@ int main() {
   int totalCents{priceCents * ticketCount};
 
   // TODO: Apply the discount when the ticket count is at least 4.
-
+  if (ticketCount >= 4) {
+    totalCents = totalCents - 500;
+  }
   std::cout << "Total (cents): " << totalCents << '\n';
 }
